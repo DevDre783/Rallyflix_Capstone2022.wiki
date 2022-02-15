@@ -1,26 +1,26 @@
-#API Documentation
-##API-Routes
-###This web app uses the following API routes to dynamically update the page.
+# API Documentation
+## API-Routes
+### This web app uses the following API routes to dynamically update the page.
 
-##Authentication
-###Users can login, signup or log in as a demo user.
-###GET /signup
-###POST /signup
-###GET /login
-###POST /login
+## 1. Authentication
+### Users can login, signup or log in as a demo user.
+### GET /signup
+### POST /signup
+### GET /login
+### POST /login
 
-##Posts
-###An authenticated user may create, edit and delete their posts and view all other users' posts.
-###GET /api/posts
-###GET /api/posts/:postId
-###POST /api/posts
-###PUT /api/posts/:postId
-###DELETE /api/posts/:postId
+## 2. Favorites
+### An authenticated user may create, edit and delete their lists and view all created lists.
+### GET /api/favorites
+### GET /api/favorites/:listId
+### POST /api/favorites
+### PUT /api/favorites/:listId
+### DELETE /api/favorites/:listId
 
-##Comments
-###An authenticated user may create, edit and delete their comments and view all other users' comments.
-###GET /api/comments
-###GET /api/comments/:commentId
-###POST /api/comments
-###PUT /api/comments/:commentId
-###DELETE /api/comments/:commentId
+## 3. Reviews
+### An authenticated user may create, edit and delete their reviews and view all other users' reviews.
+### GET /api/reviews
+### GET /api/reviews/:reviewId
+### POST /api/reviews
+### PUT /api/reviews/:reviewId
+### DELETE /api/reviews/:reviewId
