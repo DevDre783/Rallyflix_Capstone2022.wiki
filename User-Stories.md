@@ -62,11 +62,6 @@ endpoint /favorites/:listId/delete
   * When I click this add button, the page has a dropdown of choices that allows me to choose from my existing lists on the favorites page to add to and submit.
   * Upon submitting, I will receive a success message that my Rally Videos has been added to my specified list. 
 
-## Delete Rally Videos from list
-  * As a logged in user, I can remove Rally Video(s) off of my list so that I can organize my favorites page.
-  * On a specific list, there is a list of Rally Videos where next to each one there is a button to remove the Rally Video off that list.
-  * Clicking it should dynamically remove the Rally Video off the list of Rally Videos in that list.
-
 
 # Rally Videos
 ## Read
